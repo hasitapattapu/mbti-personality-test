@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>MBTI Explorer</title>
+  <link rel="stylesheet" href="./style.css">
+  <link rel="icon" href="./assets/logo.webp" type="image/webp">
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="logo-name">
+      <img src="./assets/logo.webp" alt="Logo" id="site-logo">
+      <span class="site-title">MBTI Explorer</span>
+    </div>
+    <nav class="nav-bar">
+      <div class="dropdown">
+        <button class="dropbtn">Personality Tests ▼</button>
+        <div class="dropdown-content">
+          <a href="./enneagram/en.html">Enneagram Personality Test</a>
+          <a href="./career/career.html">Career Competency test</a>
+        </div>
+      </div>
+      <div class="nav-item">
+        <a href="./personality_traits/personality.html">Personality Traits</a>
+      </div>
+    </nav>
+  </header>
+
+<!-- Hero Section -->
+<section class="hero">
+  <div class="hero-content">
+    <h1>MBTI Personality Test</h1>
+    <p>Learn to know yourself better with this personality test</p>
+    <button id="startTestBtn">Start Test</button>
+  </div>
+</section>
+
+  <!-- What is MBTI Section (Updated layout) -->
+<section class="what-is-mbti">
+  <div class="what-is-mbti-text">
+    <h2>What is MBTI?</h2>
+
+    <p>
+      The <strong>MBTI (Myers-Briggs Type Indicator)</strong> is a personality assessment tool that categorizes individuals into one of 16 personality types by measuring their preferences across four dichotomous characteristics:
+    </p>
+
+    <ul class="mbti-points">
+      <li><strong>Extraversion / Introversion</strong></li>
+      <li><strong>Sensing / Intuition</strong></li>
+      <li><strong>Thinking / Feeling</strong></li>
+      <li><strong>Judging / Perceiving</strong></li>
+    </ul>
+
+    <p>
+      Based on Carl Jung's theory of psychological types, it's widely used to foster self‑understanding, improve interpersonal relationships, and explore career development paths.
+    </p>
+  </div>
+
+  <div class="mbti-image-container">
+    <img src="./assets/mbti.png" alt="MBTI Traits Description" class="mbti-image">
+  </div>
+</section>
+
+<!-- Fixed Chatbot Icon -->
+<div id="chatbotIcon">
+  <img src="assets/chatbot.jpg" alt="Chatbot Icon" />
+</div>
+
+<!-- Chatbot Popup -->
+<div id="chatbot" class="chatbot-popup hidden">
+  <div class="chatbot-header">
+    <img src="assets/chatbot.jpg" alt="Mello" class="chatbot-icon" />
+    <span class="chatbot-title">Mello</span>
+    <button id="closeChatbot">×</button>
+  </div>
+  <div class="chatbot-body" id="chatbotBody">
+    <p class="bot">Hi! I'm <strong>Mello</strong>. Ask me anything about MBTI!</p>
+  </div>
+  <div class="chatbot-input">
+    <input type="text" id="userInput" placeholder="Type your question..." />
+    <button id="sendBtn">Send</button>
+  </div>
+</div>
+
+  <!-- Instruction Popup -->
+  <div id="instructionModal" class="modal">
+    <div class="modal-content">
+      <span class="close-button" id="closeModal">×</span>
+      <h2>Instructions</h2>
+      <ul>
+        <li>There are no right answers to any of these questions.</li>
+        <li>Answer the questions quickly, do not over-analyze them.</li>
+        <li>Answer as “the way you are”, not “the way you’d like to be seen.”</li>
+      </ul>
+      <button id="modalGotIt">Okay, I got it!</button>
+    </div>
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>

@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Career Competency Descriptions</title>
+  <link rel="stylesheet" href="career.css" />
+  <link rel="icon" href="../assets/logo.webp" type="image/webp">
+  <style>
+    .career-container {
+      max-width: 1000px;
+      margin: 40px auto;
+      padding: 30px 40px;
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    }
+
+    .career-container h2 {
+      text-align: center;
+      color: #0b1f3a;
+      font-size: 26px;
+      margin-bottom: 15px;
+    }
+
+    .career-container p {
+      font-size: 16px;
+      line-height: 1.7;
+      color: #444;
+      margin-bottom: 35px;
+      text-align: justify;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 15px;
+      margin-top: 20px;
+    }
+
+    table thead {
+      background-color: #0b1f3a;
+      color: white;
+    }
+
+    th, td {
+      padding: 14px 16px;
+      text-align: left;
+      border: 1px solid #ddd;
+      vertical-align: top;
+    }
+
+    tr:nth-child(even) {
+      background-color: #f9f9f9;
+    }
+
+    tr:hover td {
+      background-color: #f0f4ff;
+    }
+
+    @media (max-width: 768px) {
+      table, thead, tbody, th, td, tr {
+        display: block;
+      }
+      th {
+        background: #0b1f3a;
+        color: white;
+      }
+      td {
+        border: none;
+        border-bottom: 1px solid #eee;
+        padding: 12px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ✅ HEADER (copied exactly from career.html) -->
+  <header class="site-header">
+    <div class="logo-name">
+      <img src="../assets/logo.webp" alt="Logo" id="site-logo">
+      <span class="site-title">MBTI Explorer</span>
+    </div>
+    <nav class="nav-bar">
+      <div class="dropdown">
+        <button class="dropbtn">Personality Tests ▼</button>
+        <div class="dropdown-content">
+          <a href="../mbti/mbti.html">MBTI Personality Test</a>
+          <a href="../disc/di.html">DISC Personality Test</a>
+          <a href="../enneagram/en.html">Enneagram Personality Test</a>
+        </div>
+      </div>
+      <div class="nav-item">
+        <a href="../personality_traits/personality.html">Personality Traits</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ✅ MAIN CONTENT -->
+  <div class="career-container">
+    <h2>What is the Career Competency Test?</h2>
+    <p>
+      The Career Competency Test is a self-assessment tool designed to help individuals identify their dominant skills across 16 workplace competencies. By responding to realistic workplace scenarios, users gain clarity about their strengths and how these relate to professional roles. The test promotes personal growth and assists with informed career choices by providing clear descriptions, practical examples, and ideal job matches for each competency.
+    </p>
+
+    <h2>Career Competency Descriptions</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Competency</th>
+          <th>Meaning</th>
+          <th>Example</th>
+          <th>Suitable Professions</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Checking</td>
+          <td>Thoroughly reviews details and identifies mistakes.</td>
+          <td>Double-checking reports before submission.</td>
+          <td>Editor, Auditor, QA Analyst</td>
+        </tr>
+        <tr>
+          <td>Self-Management and Self-Development</td>
+          <td>Organizes tasks and improves personal skills proactively.</td>
+          <td>Learning a new tool on your own to increase productivity.</td>
+          <td>Entrepreneur, Developer, Researcher</td>
+        </tr>
+        <tr>
+          <td>Helping</td>
+          <td>Supports others in their work and development.</td>
+          <td>Mentoring a struggling colleague.</td>
+          <td>Teacher, Counselor, Nurse</td>
+        </tr>
+        <tr>
+          <td>Persevering</td>
+          <td>Stays focused and overcomes obstacles.</td>
+          <td>Continuing work despite setbacks.</td>
+          <td>Athlete, Engineer, Scientist</td>
+        </tr>
+        <tr>
+          <td>Networking</td>
+          <td>Builds and maintains professional contacts.</td>
+          <td>Engaging with peers at a conference.</td>
+          <td>Salesperson, Consultant, PR Officer</td>
+        </tr>
+        <tr>
+          <td>Noticing</td>
+          <td>Observes and interprets small changes accurately.</td>
+          <td>Identifying team tension before conflict arises.</td>
+          <td>UX Designer, Detective, Customer Support</td>
+        </tr>
+        <tr>
+          <td>Communicating Verbally</td>
+          <td>Expresses ideas clearly in speech.</td>
+          <td>Leading an effective meeting.</td>
+          <td>Trainer, Broadcaster, Manager</td>
+        </tr>
+        <tr>
+          <td>Creating</td>
+          <td>Generates original ideas or solutions.</td>
+          <td>Developing a new app concept.</td>
+          <td>Designer, Innovator, Artist</td>
+        </tr>
+        <tr>
+          <td>Analyzing</td>
+          <td>Thinks logically and evaluates data effectively.</td>
+          <td>Breaking down user feedback into insights.</td>
+          <td>Analyst, Engineer, Researcher</td>
+        </tr>
+        <tr>
+          <td>Influencing</td>
+          <td>Persuades others and promotes change.</td>
+          <td>Convincing a team to adopt a new system.</td>
+          <td>Marketer, Politician, Leader</td>
+        </tr>
+        <tr>
+          <td>Taking Initiative</td>
+          <td>Acts without being asked, self-starts.</td>
+          <td>Creating a proposal for process improvement.</td>
+          <td>Founder, Project Lead, Developer</td>
+        </tr>
+        <tr>
+          <td>Exploring</td>
+          <td>Seeks out new ideas and experiences.</td>
+          <td>Learning about a new domain outside your role.</td>
+          <td>Journalist, Researcher, Consultant</td>
+        </tr>
+        <tr>
+          <td>Organizing</td>
+          <td>Plans and arranges resources efficiently.</td>
+          <td>Creating a detailed project timeline.</td>
+          <td>Coordinator, Event Manager, Admin</td>
+        </tr>
+        <tr>
+          <td>Learning</td>
+          <td>Quickly grasps and applies new knowledge.</td>
+          <td>Mastering a new skill via online course.</td>
+          <td>Student, Analyst, Developer</td>
+        </tr>
+        <tr>
+          <td>Communicating in Writing</td>
+          <td>Conveys ideas clearly via written text.</td>
+          <td>Writing a proposal for stakeholders.</td>
+          <td>Writer, Copyeditor, Documentation Specialist</td>
+        </tr>
+        <tr>
+          <td>Deciding</td>
+          <td>Makes informed and timely decisions.</td>
+          <td>Selecting a vendor after evaluating all bids.</td>
+          <td>Product Manager, CEO, Strategist</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</body>
+</html>

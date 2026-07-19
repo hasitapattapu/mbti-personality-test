@@ -1,0 +1,665 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>MBTI Personality Prediction</title>
+  <link rel="stylesheet" href="mbti.css">
+  <link rel="icon" href="../assets/logo.webp" type="image/webp">
+</head>
+<body>
+
+  <!-- ================= HEADER ================= -->
+  <header class="site-header">
+    <div class="logo-name">
+      <img src="../assets/logo.webp" alt="Logo" id="site-logo">
+      <span class="site-title">MBTI Explorer</span>
+    </div>
+    <nav class="nav-bar">
+      <div class="dropdown">
+        <button class="dropbtn">Personality Tests ▼</button>
+        <div class="dropdown-content">
+          <a href="../enneagram/en.html">Enneagram Personality Test</a>
+          <a href="../career/career.html">Career Competency Test</a>
+        </div>
+      </div>
+      <div class="nav-item">
+        <a href="../personality_traits/personality.html">Personality Traits</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ================= MAIN CONTENT ================= -->
+  <main id="mbtiTestContent">
+    <section class="mbti-intro">
+      <h1>MBTI Personality Prediction</h1>
+      <p>Answer the following 60 questions honestly to discover your MBTI personality type.</p>
+    </section>
+
+    <!-- ================= QUESTIONS SECTION ================= -->
+    <div id="questionnaire">
+      <!-- 60 Questions divided into 5 pages (12 each) -->
+      <!-- Each question alternates between white and grey boxes -->
+
+      <!-- PAGE 1 -->
+      <div class="page" id="page1">
+        <div class="question-box white"><p>1. I feel energized when I'm around other people.</p>
+          <div class="options">
+            <label><input type="radio" name="q1" value="1"> Strongly Disagree</label>
+            <label><input type="radio" name="q1" value="2"> Disagree</label>
+            <label><input type="radio" name="q1" value="3"> Neutral</label>
+            <label><input type="radio" name="q1" value="4"> Agree</label>
+            <label><input type="radio" name="q1" value="5"> Strongly Agree</label>
+          </div>
+        </div>
+
+        <div class="question-box grey"><p>2. I prefer group activities over spending time alone.</p>
+          <div class="options">
+            <label><input type="radio" name="q2" value="1"> Strongly Disagree</label>
+            <label><input type="radio" name="q2" value="2"> Disagree</label>
+            <label><input type="radio" name="q2" value="3"> Neutral</label>
+            <label><input type="radio" name="q2" value="4"> Agree</label>
+            <label><input type="radio" name="q2" value="5"> Strongly Agree</label>
+          </div>
+        </div>
+
+        <div class="question-box white"><p>3. I find it easy to start conversations with strangers.</p>
+          <div class="options">
+            <label><input type="radio" name="q3" value="1"> Strongly Disagree</label>
+            <label><input type="radio" name="q3" value="2"> Disagree</label>
+            <label><input type="radio" name="q3" value="3"> Neutral</label>
+            <label><input type="radio" name="q3" value="4"> Agree</label>
+            <label><input type="radio" name="q3" value="5"> Strongly Agree</label>
+          </div>
+        </div>
+
+        <div class="question-box grey"><p>4. I often speak before I think.</p>
+          <div class="options">
+            <label><input type="radio" name="q4" value="1"> Strongly Disagree</label>
+            <label><input type="radio" name="q4" value="2"> Disagree</label>
+            <label><input type="radio" name="q4" value="3"> Neutral</label>
+            <label><input type="radio" name="q4" value="4"> Agree</label>
+            <label><input type="radio" name="q4" value="5"> Strongly Agree</label>
+          </div>
+        </div>
+
+        <div class="question-box white"><p>5. I enjoy being the center of attention.</p>
+          <div class="options">
+            <label><input type="radio" name="q5" value="1"> Strongly Disagree</label>
+            <label><input type="radio" name="q5" value="2"> Disagree</label>
+            <label><input type="radio" name="q5" value="3"> Neutral</label>
+            <label><input type="radio" name="q5" value="4"> Agree</label>
+            <label><input type="radio" name="q5" value="5"> Strongly Agree</label>
+          </div>
+        </div>
+
+        <div class="question-box grey"><p>6. I get bored when I spend too much time alone.</p>
+          <div class="options">
+            <label><input type="radio" name="q6" value="1"> Strongly Disagree</label>
+            <label><input type="radio" name="q6" value="2"> Disagree</label>
+            <label><input type="radio" name="q6" value="3"> Neutral</label>
+            <label><input type="radio" name="q6" value="4"> Agree</label>
+            <label><input type="radio" name="q6" value="5"> Strongly Agree</label>
+          </div>
+        </div>
+
+        <div class="question-box white"><p>7. I find large social gatherings exciting.</p>
+          <div class="options">
+            <label><input type="radio" name="q7" value="1"> Strongly Disagree</label>
+            <label><input type="radio" name="q7" value="2"> Disagree</label>
+            <label><input type="radio" name="q7" value="3"> Neutral</label>
+            <label><input type="radio" name="q7" value="4"> Agree</label>
+            <label><input type="radio" name="q7" value="5"> Strongly Agree</label>
+          </div>
+        </div>
+
+        <div class="question-box grey"><p>8. I like to share my thoughts openly with others.</p>
+          <div class="options">
+            <label><input type="radio" name="q8" value="1"> Strongly Disagree</label>
+            <label><input type="radio" name="q8" value="2"> Disagree</label>
+            <label><input type="radio" name="q8" value="3"> Neutral</label>
+            <label><input type="radio" name="q8" value="4"> Agree</label>
+            <label><input type="radio" name="q8" value="5"> Strongly Agree</label>
+          </div>
+        </div>
+
+        <div class="question-box white"><p>9. I prefer to talk through problems rather than think alone.</p>
+          <div class="options">
+            <label><input type="radio" name="q9" value="1"> Strongly Disagree</label>
+            <label><input type="radio" name="q9" value="2"> Disagree</label>
+            <label><input type="radio" name="q9" value="3"> Neutral</label>
+            <label><input type="radio" name="q9" value="4"> Agree</label>
+            <label><input type="radio" name="q9" value="5"> Strongly Agree</label>
+          </div>
+        </div>
+
+        <div class="question-box grey"><p>10. I feel comfortable in crowds.</p>
+          <div class="options">
+            <label><input type="radio" name="q10" value="1"> Strongly Disagree</label>
+            <label><input type="radio" name="q10" value="2"> Disagree</label>
+            <label><input type="radio" name="q10" value="3"> Neutral</label>
+            <label><input type="radio" name="q10" value="4"> Agree</label>
+            <label><input type="radio" name="q10" value="5"> Strongly Agree</label>
+          </div>
+        </div>
+
+        <div class="question-box white"><p>11. I gain energy by interacting with people.</p>
+          <div class="options">
+            <label><input type="radio" name="q11" value="1"> Strongly Disagree</label>
+            <label><input type="radio" name="q11" value="2"> Disagree</label>
+            <label><input type="radio" name="q11" value="3"> Neutral</label>
+            <label><input type="radio" name="q11" value="4"> Agree</label>
+            <label><input type="radio" name="q11" value="5"> Strongly Agree</label>
+          </div>
+        </div>
+
+        <div class="question-box grey"><p>12. I tend to make new friends easily.</p>
+          <div class="options">
+            <label><input type="radio" name="q12" value="1"> Strongly Disagree</label>
+            <label><input type="radio" name="q12" value="2"> Disagree</label>
+            <label><input type="radio" name="q12" value="3"> Neutral</label>
+            <label><input type="radio" name="q12" value="4"> Agree</label>
+            <label><input type="radio" name="q12" value="5"> Strongly Agree</label>
+          </div>
+        </div>
+      </div>
+
+      <!-- PAGE 2 -->
+      <div class="page" id="page2" style="display:none;">
+        <div class="question-box white"><p>13. I often initiate conversations.</p>
+          <div class="options">
+            <label><input type="radio" name="q13" value="1"> Strongly Disagree</label>
+            <label><input type="radio" name="q13" value="2"> Disagree</label>
+            <label><input type="radio" name="q13" value="3"> Neutral</label>
+            <label><input type="radio" name="q13" value="4"> Agree</label>
+            <label><input type="radio" name="q13" value="5"> Strongly Agree</label>
+          </div>
+        </div>
+
+        <div class="question-box grey"><p>14. I prefer working in teams over working alone.</p>
+          <div class="options">
+            <label><input type="radio" name="q14" value="1"> Strongly Disagree</label>
+            <label><input type="radio" name="q14" value="2"> Disagree</label>
+            <label><input type="radio" name="q14" value="3"> Neutral</label>
+            <label><input type="radio" name="q14" value="4"> Agree</label>
+            <label><input type="radio" name="q14" value="5"> Strongly Agree</label>
+          </div>
+        </div>
+
+        <div class="question-box white"><p>15. I thrive in fast-paced environments with lots of interaction.</p>
+          <div class="options">
+            <label><input type="radio" name="q15" value="1"> Strongly Disagree</label>
+            <label><input type="radio" name="q15" value="2"> Disagree</label>
+            <label><input type="radio" name="q15" value="3"> Neutral</label>
+            <label><input type="radio" name="q15" value="4"> Agree</label>
+            <label><input type="radio" name="q15" value="5"> Strongly Agree</label>
+          </div>
+        </div>
+
+        <div class="question-box grey"><p>16. I focus more on facts than theories.</p>
+          <div class="options">
+            <label><input type="radio" name="q16" value="1"> Strongly Disagree</label>
+            <label><input type="radio" name="q16" value="2"> Disagree</label>
+            <label><input type="radio" name="q16" value="3"> Neutral</label>
+            <label><input type="radio" name="q16" value="4"> Agree</label>
+            <label><input type="radio" name="q16" value="5"> Strongly Agree</label>
+          </div>
+        </div>
+
+        <div class="question-box white"><p>17. I prefer step-by-step instructions over open-ended guidelines.</p>
+          <div class="options">
+            <label><input type="radio" name="q17" value="1"> Strongly Disagree</label>
+            <label><input type="radio" name="q17" value="2"> Disagree</label>
+            <label><input type="radio" name="q17" value="3"> Neutral</label>
+            <label><input type="radio" name="q17" value="4"> Agree</label>
+            <label><input type="radio" name="q17" value="5"> Strongly Agree</label>
+          </div>
+        </div>
+
+        <div class="question-box grey"><p>18.  I notice details most people miss.</p>
+          <div class="options">
+            <label><input type="radio" name="q18" value="1"> Strongly Disagree</label>
+            <label><input type="radio" name="q18" value="2"> Disagree</label>
+            <label><input type="radio" name="q18" value="3"> Neutral</label>
+            <label><input type="radio" name="q18" value="4"> Agree</label>
+            <label><input type="radio" name="q18" value="5"> Strongly Agree</label>
+          </div>
+        </div>
+
+        <div class="question-box white"><p>19. I rely on past experiences to make decisions.</p>
+          <div class="options">
+            <label><input type="radio" name="q19" value="1"> Strongly Disagree</label>
+            <label><input type="radio" name="q19" value="2"> Disagree</label>
+            <label><input type="radio" name="q19" value="3"> Neutral</label>
+            <label><input type="radio" name="q19" value="4"> Agree</label>
+            <label><input type="radio" name="q19" value="5"> Strongly Agree</label>
+          </div>
+        </div>
+
+        <div class="question-box grey"><p>20. I enjoy learning practical skills.</p>
+          <div class="options">
+            <label><input type="radio" name="q20" value="1"> Strongly Disagree</label>
+            <label><input type="radio" name="q20" value="2"> Disagree</label>
+            <label><input type="radio" name="q20" value="3"> Neutral</label>
+            <label><input type="radio" name="q20" value="4"> Agree</label>
+            <label><input type="radio" name="q20" value="5"> Strongly Agree</label>
+          </div>
+        </div>
+
+        <div class="question-box white"><p>21. I like dealing with real things more than abstract ideas.</p>
+          <div class="options">
+            <label><input type="radio" name="q21" value="1"> Strongly Disagree</label>
+            <label><input type="radio" name="q21" value="2"> Disagree</label>
+            <label><input type="radio" name="q21" value="3"> Neutral</label>
+            <label><input type="radio" name="q21" value="4"> Agree</label>
+            <label><input type="radio" name="q21" value="5"> Strongly Agree</label>
+          </div>
+        </div>
+
+        <div class="question-box grey"><p>22. I trust facts more than gut feelings.</p>
+          <div class="options">
+            <label><input type="radio" name="q22" value="1"> Strongly Disagree</label>
+            <label><input type="radio" name="q22" value="2"> Disagree</label>
+            <label><input type="radio" name="q22" value="3"> Neutral</label>
+            <label><input type="radio" name="q22" value="4"> Agree</label>
+            <label><input type="radio" name="q22" value="5"> Strongly Agree</label>
+          </div>
+        </div>
+
+        <div class="question-box white"><p>23.  I prefer using proven methods rather than experimenting.</p>
+          <div class="options">
+            <label><input type="radio" name="q23" value="1"> Strongly Disagree</label>
+            <label><input type="radio" name="q23" value="2"> Disagree</label>
+            <label><input type="radio" name="q23" value="3"> Neutral</label>
+            <label><input type="radio" name="q23" value="4"> Agree</label>
+            <label><input type="radio" name="q23" value="5"> Strongly Agree</label>
+          </div>
+        </div>
+
+        <div class="question-box grey"><p>24.  I remember specific facts more easily than concepts.</p>
+          <div class="options">
+            <label><input type="radio" name="q24" value="1"> Strongly Disagree</label>
+            <label><input type="radio" name="q24" value="2"> Disagree</label>
+            <label><input type="radio" name="q24" value="3"> Neutral</label>
+            <label><input type="radio" name="q24" value="4"> Agree</label>
+            <label><input type="radio" name="q24" value="5"> Strongly Agree</label>
+          </div>
+        </div>
+      </div>
+
+      <!-- PAGE 3 -->
+      <div class="page" id="page3" style="display:none;">
+        <div class="question-box white"><p>25. I value practicality over imagination.</p>
+          <div class="options">
+            <label><input type="radio" name="q25" value="1"> Strongly Disagree</label>
+            <label><input type="radio" name="q25" value="2"> Disagree</label>
+            <label><input type="radio" name="q25" value="3"> Neutral</label>
+            <label><input type="radio" name="q25" value="4"> Agree</label>
+            <label><input type="radio" name="q25" value="5"> Strongly Agree</label>
+          </div>
+        </div>
+
+        <div class="question-box grey"><p>26. I’m more realistic than imaginative.</p>
+          <div class="options">
+            <label><input type="radio" name="q26" value="1"> Strongly Disagree</label>
+            <label><input type="radio" name="q26" value="2"> Disagree</label>
+            <label><input type="radio" name="q26" value="3"> Neutral</label>
+            <label><input type="radio" name="q26" value="4"> Agree</label>
+            <label><input type="radio" name="q26" value="5"> Strongly Agree</label>
+          </div>
+        </div>
+
+        <div class="question-box white"><p>27. I enjoy doing things that produce tangible results.</p>
+          <div class="options">
+            <label><input type="radio" name="q27" value="1"> Strongly Disagree</label>
+            <label><input type="radio" name="q27" value="2"> Disagree</label>
+            <label><input type="radio" name="q27" value="3"> Neutral</label>
+            <label><input type="radio" name="q27" value="4"> Agree</label>
+            <label><input type="radio" name="q27" value="5"> Strongly Agree</label>
+          </div>
+        </div>
+
+        <div class="question-box grey"><p>28. I stick to what I know instead of trying something new.</p>
+          <div class="options">
+            <label><input type="radio" name="q28" value="1"> Strongly Disagree</label>
+            <label><input type="radio" name="q28" value="2"> Disagree</label>
+            <label><input type="radio" name="q28" value="3"> Neutral</label>
+            <label><input type="radio" name="q28" value="4"> Agree</label>
+            <label><input type="radio" name="q28" value="5"> Strongly Agree</label>
+          </div>
+        </div>
+
+        <div class="question-box white"><p>29. I value tradition and established practices.</p>
+          <div class="options">
+            <label><input type="radio" name="q29" value="1"> Strongly Disagree</label>
+            <label><input type="radio" name="q29" value="2"> Disagree</label>
+            <label><input type="radio" name="q29" value="3"> Neutral</label>
+            <label><input type="radio" name="q29" value="4"> Agree</label>
+            <label><input type="radio" name="q29" value="5"> Strongly Agree</label>
+          </div>
+        </div>
+
+        <div class="question-box grey"><p>30.  I prefer clear, concrete information.</p>
+          <div class="options">
+            <label><input type="radio" name="q30" value="1"> Strongly Disagree</label>
+            <label><input type="radio" name="q30" value="2"> Disagree</label>
+            <label><input type="radio" name="q30" value="3"> Neutral</label>
+            <label><input type="radio" name="q30" value="4"> Agree</label>
+            <label><input type="radio" name="q30" value="5"> Strongly Agree</label>
+          </div>
+        </div>
+
+        <div class="question-box white"><p>31. I make decisions using logic rather than emotions.</p>
+          <div class="options">
+            <label><input type="radio" name="q31" value="1"> Strongly Disagree</label>
+            <label><input type="radio" name="q31" value="2"> Disagree</label>
+            <label><input type="radio" name="q31" value="3"> Neutral</label>
+            <label><input type="radio" name="q31" value="4"> Agree</label>
+            <label><input type="radio" name="q31" value="5"> Strongly Agree</label>
+          </div>
+        </div>
+
+        <div class="question-box grey"><p>32. I believe fairness is more important than kindness.</p>
+          <div class="options">
+            <label><input type="radio" name="q32" value="1"> Strongly Disagree</label>
+            <label><input type="radio" name="q32" value="2"> Disagree</label>
+            <label><input type="radio" name="q32" value="3"> Neutral</label>
+            <label><input type="radio" name="q32" value="4"> Agree</label>
+            <label><input type="radio" name="q32" value="5"> Strongly Agree</label>
+          </div>
+        </div>
+
+        <div class="question-box white"><p>33. I value truth over tact in communication.</p>
+          <div class="options">
+            <label><input type="radio" name="q33" value="1"> Strongly Disagree</label>
+            <label><input type="radio" name="q33" value="2"> Disagree</label>
+            <label><input type="radio" name="q33" value="3"> Neutral</label>
+            <label><input type="radio" name="q33" value="4"> Agree</label>
+            <label><input type="radio" name="q33" value="5"> Strongly Agree</label>
+          </div>
+        </div>
+
+        <div class="question-box grey"><p>34. I stay calm and objective in emotional situations.</p>
+          <div class="options">
+            <label><input type="radio" name="q34" value="1"> Strongly Disagree</label>
+            <label><input type="radio" name="q34" value="2"> Disagree</label>
+            <label><input type="radio" name="q34" value="3"> Neutral</label>
+            <label><input type="radio" name="q34" value="4"> Agree</label>
+            <label><input type="radio" name="q34" value="5"> Strongly Agree</label>
+          </div>
+        </div>
+
+        <div class="question-box white"><p>35. I prioritize tasks based on logic rather than personal feelings.</p>
+          <div class="options">
+            <label><input type="radio" name="q35" value="1"> Strongly Disagree</label>
+            <label><input type="radio" name="q35" value="2"> Disagree</label>
+            <label><input type="radio" name="q35" value="3"> Neutral</label>
+            <label><input type="radio" name="q35" value="4"> Agree</label>
+            <label><input type="radio" name="q35" value="5"> Strongly Agree</label>
+          </div>
+        </div>
+        <div class="question-box grey"><p>36. I believe facts matter more than feelings.</p>
+          <div class="options">
+            <label><input type="radio" name="q36" value="1"> Strongly Disagree</label>
+            <label><input type="radio" name="q36" value="2"> Disagree</label>
+            <label><input type="radio" name="q36" value="3"> Neutral</label>
+            <label><input type="radio" name="q36" value="4"> Agree</label>
+            <label><input type="radio" name="q36" value="5"> Strongly Agree</label>
+          </div>
+        </div>
+      </div>
+
+      <!-- PAGE 4 -->
+      <div class="page" id="page4" style="display:none;">
+        <div class="question-box white"><p>37. I find it hard to understand others' emotional reactions.</p>
+          <div class="options">
+            <label><input type="radio" name="q37" value="1"> Strongly Disagree</label>
+            <label><input type="radio" name="q37" value="2"> Disagree</label>
+            <label><input type="radio" name="q37" value="3"> Neutral</label>
+            <label><input type="radio" name="q37" value="4"> Agree</label>
+            <label><input type="radio" name="q37" value="5"> Strongly Agree</label>
+          </div>
+        </div>
+
+        <div class="question-box grey"><p>38. I handle criticism well.</p>
+          <div class="options">
+            <label><input type="radio" name="q38" value="1"> Strongly Disagree</label>
+            <label><input type="radio" name="q38" value="2"> Disagree</label>
+            <label><input type="radio" name="q38" value="3"> Neutral</label>
+            <label><input type="radio" name="q38" value="4"> Agree</label>
+            <label><input type="radio" name="q38" value="5"> Strongly Agree</label>
+          </div>
+        </div>
+
+        <div class="question-box white"><p>39. I try to remain detached when solving conflicts.</p>
+          <div class="options">
+            <label><input type="radio" name="q39" value="1"> Strongly Disagree</label>
+            <label><input type="radio" name="q39" value="2"> Disagree</label>
+            <label><input type="radio" name="q39" value="3"> Neutral</label>
+            <label><input type="radio" name="q39" value="4"> Agree</label>
+            <label><input type="radio" name="q39" value="5"> Strongly Agree</label>
+          </div>
+        </div>
+
+        <div class="question-box grey"><p>40. I prefer to focus on tasks rather than people's feelings.</p>
+          <div class="options">
+            <label><input type="radio" name="q40" value="1"> Strongly Disagree</label>
+            <label><input type="radio" name="q40" value="2"> Disagree</label>
+            <label><input type="radio" name="q40" value="3"> Neutral</label>
+            <label><input type="radio" name="q40" value="4"> Agree</label>
+            <label><input type="radio" name="q40" value="5"> Strongly Agree</label>
+          </div>
+        </div>
+        
+        <div class="question-box white"><p>41. I enjoy debates and logical arguments.</p>
+          <div class="options">
+            <label><input type="radio" name="q41" value="1"> Strongly Disagree</label>
+            <label><input type="radio" name="q41" value="2"> Disagree</label>
+            <label><input type="radio" name="q41" value="3"> Neutral</label>
+            <label><input type="radio" name="q41" value="4"> Agree</label>
+            <label><input type="radio" name="q41" value="5"> Strongly Agree</label>
+          </div>
+        </div>
+
+        <div class="question-box grey"><p>42. I believe rules should be followed even if it hurts feelings.</p>
+          <div class="options">
+            <label><input type="radio" name="q42" value="1"> Strongly Disagree</label>
+            <label><input type="radio" name="q42" value="2"> Disagree</label>
+            <label><input type="radio" name="q42" value="3"> Neutral</label>
+            <label><input type="radio" name="q42" value="4"> Agree</label>
+            <label><input type="radio" name="q42" value="5"> Strongly Agree</label>
+          </div>
+        </div>
+
+        <div class="question-box white"><p>43. I trust reason more than instinct</p>
+          <div class="options">
+            <label><input type="radio" name="q43" value="1"> Strongly Disagree</label>
+            <label><input type="radio" name="q43" value="2"> Disagree</label>
+            <label><input type="radio" name="q43" value="3"> Neutral</label>
+            <label><input type="radio" name="q43" value="4"> Agree</label>
+            <label><input type="radio" name="q43" value="5"> Strongly Agree</label>
+          </div>
+        </div>
+        <div class="question-box grey"><p>44. I solve problems with analysis instead of empathy.</p>
+          <div class="options">
+            <label><input type="radio" name="q44" value="1"> Strongly Disagree</label>
+            <label><input type="radio" name="q44" value="2"> Disagree</label>
+            <label><input type="radio" name="q44" value="3"> Neutral</label>
+            <label><input type="radio" name="q44" value="4"> Agree</label>
+            <label><input type="radio" name="q44" value="5"> Strongly Agree</label>
+          </div>
+        </div>
+
+        <div class="question-box white"><p>45. I admire people who are logical more than those who are warm.</p>
+          <div class="options">
+            <label><input type="radio" name="q45" value="1"> Strongly Disagree</label>
+            <label><input type="radio" name="q45" value="2"> Disagree</label>
+            <label><input type="radio" name="q45" value="3"> Neutral</label>
+            <label><input type="radio" name="q45" value="4"> Agree</label>
+            <label><input type="radio" name="q45" value="5"> Strongly Agree</label>
+          </div>
+        </div>
+
+        <div class="question-box grey"><p>46. I like making detailed plans before doing anything.</p>
+          <div class="options">
+            <label><input type="radio" name="q46" value="1"> Strongly Disagree</label>
+            <label><input type="radio" name="q46" value="2"> Disagree</label>
+            <label><input type="radio" name="q46" value="3"> Neutral</label>
+            <label><input type="radio" name="q46" value="4"> Agree</label>
+            <label><input type="radio" name="q46" value="5"> Strongly Agree</label>
+          </div>
+        </div>
+        <div class="question-box white"><p>47. I prefer a structured and organized lifestyle.</p>
+          <div class="options">
+            <label><input type="radio" name="q47" value="1"> Strongly Disagree</label>
+            <label><input type="radio" name="q47" value="2"> Disagree</label>
+            <label><input type="radio" name="q47" value="3"> Neutral</label>
+            <label><input type="radio" name="q47" value="4"> Agree</label>
+            <label><input type="radio" name="q47" value="5"> Strongly Agree</label>
+          </div>
+        </div>
+
+        <div class="question-box grey"><p>48. I feel stressed when things are last-minute or unplanned.</p>
+          <div class="options">
+            <label><input type="radio" name="q48" value="1"> Strongly Disagree</label>
+            <label><input type="radio" name="q48" value="2"> Disagree</label>
+            <label><input type="radio" name="q48" value="3"> Neutral</label>
+            <label><input type="radio" name="q48" value="4"> Agree</label>
+            <label><input type="radio" name="q48" value="5"> Strongly Agree</label>
+          </div>
+        </div>
+      </div>
+
+      <!-- PAGE 5 -->
+      <div class="page" id="page5" style="display:none;">
+        <div class="question-box white"><p>49. I prefer having decisions made rather than keeping options open</p>
+          <div class="options">
+            <label><input type="radio" name="q49" value="1"> Strongly Disagree</label>
+            <label><input type="radio" name="q49" value="2"> Disagree</label>
+            <label><input type="radio" name="q49" value="3"> Neutral</label>
+            <label><input type="radio" name="q49" value="4"> Agree</label>
+            <label><input type="radio" name="q49" value="5"> Strongly Agree</label>
+          </div>
+        </div>
+
+        <div class="question-box grey"><p>50. I work better with deadlines and clear goals.</p>
+          <div class="options">
+            <label><input type="radio" name="q50" value="1"> Strongly Disagree</label>
+            <label><input type="radio" name="q50" value="2"> Disagree</label>
+            <label><input type="radio" name="q50" value="3"> Neutral</label>
+            <label><input type="radio" name="q50" value="4"> Agree</label>
+            <label><input type="radio" name="q50" value="5"> Strongly Agree</label>
+          </div>
+        </div>
+
+        <div class="question-box white"><p>51. I like to stick to schedules.</p>
+          <div class="options">
+            <label><input type="radio" name="q51" value="1"> Strongly Disagree</label>
+            <label><input type="radio" name="q51" value="2"> Disagree</label>
+            <label><input type="radio" name="q51" value="3"> Neutral</label>
+            <label><input type="radio" name="q51" value="4"> Agree</label>
+            <label><input type="radio" name="q51" value="5"> Strongly Agree</label>
+          </div>
+        </div>
+
+        <div class="question-box grey"><p>52. I prefer to finish one task before starting another.</p>
+          <div class="options">
+            <label><input type="radio" name="q52" value="1"> Strongly Disagree</label>
+            <label><input type="radio" name="q52" value="2"> Disagree</label>
+            <label><input type="radio" name="q52" value="3"> Neutral</label>
+            <label><input type="radio" name="q52" value="4"> Agree</label>
+            <label><input type="radio" name="q52" value="5"> Strongly Agree</label>
+          </div>
+        </div>
+
+        <div class="question-box white"><p>53. I feel more comfortable after making a decision.</p>
+          <div class="options">
+            <label><input type="radio" name="q53" value="1"> Strongly Disagree</label>
+            <label><input type="radio" name="q53" value="2"> Disagree</label>
+            <label><input type="radio" name="q53" value="3"> Neutral</label>
+            <label><input type="radio" name="q53" value="4"> Agree</label>
+            <label><input type="radio" name="q53" value="5"> Strongly Agree</label>
+          </div>
+        </div>
+
+        <div class="question-box grey"><p>54. I like to have a clear plan for my day.</p>
+          <div class="options">
+            <label><input type="radio" name="q54" value="1"> Strongly Disagree</label>
+            <label><input type="radio" name="q54" value="2"> Disagree</label>
+            <label><input type="radio" name="q54" value="3"> Neutral</label>
+            <label><input type="radio" name="q54" value="4"> Agree</label>
+            <label><input type="radio" name="q54" value="5"> Strongly Agree</label>
+          </div>
+        </div>
+
+        <div class="question-box white"><p>55. I prefer to know what to expect rather than being spontaneous.</p>
+          <div class="options">
+            <label><input type="radio" name="q55" value="1"> Strongly Disagree</label>
+            <label><input type="radio" name="q55" value="2"> Disagree</label>
+            <label><input type="radio" name="q55" value="3"> Neutral</label>
+            <label><input type="radio" name="q55" value="4"> Agree</label>
+            <label><input type="radio" name="q55" value="5"> Strongly Agree</label>
+          </div>
+          </div>
+
+        <div class="question-box grey"><p>56.  I often create to-do lists.</p>
+          <div class="options">
+            <label><input type="radio" name="q56" value="1"> Strongly Disagree</label>
+            <label><input type="radio" name="q56" value="2"> Disagree</label>
+            <label><input type="radio" name="q56" value="3"> Neutral</label>
+            <label><input type="radio" name="q56" value="4"> Agree</label>
+            <label><input type="radio" name="q56" value="5"> Strongly Agree</label>
+          </div>
+        </div>
+
+        <div class="question-box white"><p>57.  I like setting long-term goals.</p>
+          <div class="options">
+            <label><input type="radio" name="q57" value="1"> Strongly Disagree</label>
+            <label><input type="radio" name="q57" value="2"> Disagree</label>
+            <label><input type="radio" name="q57" value="3"> Neutral</label>
+            <label><input type="radio" name="q57" value="4"> Agree</label>
+            <label><input type="radio" name="q57" value="5"> Strongly Agree</label>
+          </div>
+        </div>
+        
+        <div class="question-box grey"><p>58. I feel better when things are settled and decided.</p>
+          <div class="options">
+            <label><input type="radio" name="q58" value="1"> Strongly Disagree</label>
+            <label><input type="radio" name="q58" value="2"> Disagree</label>
+            <label><input type="radio" name="q58" value="3"> Neutral</label>
+            <label><input type="radio" name="q58" value="4"> Agree</label>
+            <label><input type="radio" name="q58" value="5"> Strongly Agree</label>
+          </div>
+          </div>
+
+        <div class="question-box white"><p>59. I plan vacations in advance rather than being spontaneous.</p>
+          <div class="options">
+            <label><input type="radio" name="q59" value="1"> Strongly Disagree</label>
+            <label><input type="radio" name="q59" value="2"> Disagree</label>
+            <label><input type="radio" name="q59" value="3"> Neutral</label>
+            <label><input type="radio" name="q59" value="4"> Agree</label>
+            <label><input type="radio" name="q59" value="5"> Strongly Agree</label>
+          </div>
+          </div>
+        <div class="question-box grey"><p>60. I prefer control and order over flexibility and spontaneity.</p>
+          <div class="options">
+            <label><input type="radio" name="q60" value="1"> Strongly Disagree</label>
+            <label><input type="radio" name="q60" value="2"> Disagree</label>
+            <label><input type="radio" name="q60" value="3"> Neutral</label>
+            <label><input type="radio" name="q60" value="4"> Agree</label>
+            <label><input type="radio" name="q60" value="5"> Strongly Agree</label>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ================= PAGINATION CONTROLS ================= -->
+    <div id="paginationControls">
+      <button id="prevPageBtn" style="display: none;">Previous</button>
+      <button id="nextPageBtn">Next</button>
+      <button id="submitBtn" style="display: none;">See My Result</button>
+    </div>
+  </main>
+
+  <script src="mbti.js"></script>
+</body>
+</html>

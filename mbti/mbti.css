@@ -1,0 +1,519 @@
+/* ==========================================
+   MBTI Personality Prediction Page Styling
+   (Matching Homepage Theme - Blue)
+========================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f4f7fc;
+  color: #333;
+}
+
+/* ---------- HEADER ---------- */
+.site-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #0b1f3a;
+  padding: 20px 40px;
+  border-bottom: 1px solid #ddd;
+  position: sticky;
+  top: 0;
+  z-index: 999;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.logo-name {
+  display: flex;
+  align-items: center;
+}
+
+#site-logo {
+  width: 56px;
+  height: 56px;
+  margin-right: 14px;
+  border-radius: 50%;
+  box-shadow: 0 4px 8px rgba(92, 107, 192, 0.3);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#site-logo:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 12px rgba(92, 107, 192, 0.5);
+}
+
+.site-title {
+  font-size: 28px;
+  font-weight: 700;
+  color: #ffffff;
+  letter-spacing: 0.5px;
+}
+
+.nav-bar {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.dropbtn, .nav-item a {
+  background-color: #ffffff;
+  color: #333;
+  padding: 10px 16px;
+  font-size: 16px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-decoration: none;
+}
+
+.dropbtn:hover, .nav-item a:hover {
+  background-color: #3949AB;
+  color: #fff;
+  border-color: #3949AB;
+  transform: scale(1.05);
+}
+
+.dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #fff;
+  min-width: 220px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  z-index: 1;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.dropdown-content a {
+  color: #333;
+  padding: 12px 18px;
+  text-decoration: none;
+  display: block;
+  transition: background-color 0.2s ease;
+}
+
+.dropdown-content a:hover {
+  background-color: #f2f2f2;
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+/* ---------- MAIN CONTAINER ---------- */
+main {
+  max-width: 950px;
+  margin: 50px auto;
+  background: #fff;
+  border-radius: 12px;
+  padding: 40px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.mbti-intro h1 {
+  font-size: 30px;
+  text-align: center;
+  color: #2a3684;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.mbti-intro p {
+  text-align: center;
+  color: #555;
+  font-size: 17px;
+  margin-bottom: 40px;
+}
+
+/* ---------- QUESTIONS ---------- */
+.page {
+  display: none;
+}
+
+.page.active {
+  display: block;
+}
+
+.question-box {
+  padding: 18px 22px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.question-box.white {
+  background-color: #ffffff;
+}
+
+.question-box.grey {
+  background-color: #f3f3f3;
+}
+
+.question-box:hover {
+  transform: scale(1.01);
+  box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+.question-box p {
+  font-weight: 600;
+  font-size: 17px;
+  color: #222;
+  margin-bottom: 12px;
+}
+
+/* ---------- OPTIONS ---------- */
+.options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.options label {
+  font-size: 15px;
+  color: #444;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.options label:hover {
+  color: #3949AB;
+}
+
+.options input[type="radio"] {
+  accent-color: #3949AB;
+  transform: scale(1.5);
+  cursor: pointer;
+}
+
+/* ---------- PAGINATION ---------- */
+#paginationControls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+#paginationControls button {
+  padding: 12px 26px;
+  font-size: 16px;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  background-color: #0b1f3a;
+  color: white;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+#paginationControls button:hover {
+  background-color: #1a2f5a;
+  transform: translateY(-2px);
+}
+
+/* Hide Previous on first page */
+#prevPageBtn[disabled],
+#prevPageBtn.hidden {
+  display: none !important;
+}
+
+/* ---------- RESPONSIVE ---------- */
+@media (max-width: 768px) {
+  main {
+    padding: 20px;
+  }
+
+  .options {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  #paginationControls {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
+/* === FINAL HEADER CONTAINER DESIGN WITH 3D HOVER & FULL HEIGHT IMAGE === */
+
+.result-container {
+  max-width: 1100px;
+  margin: 30px auto 20px;  /* ↓ reduced bottom margin */
+  padding: 50px;
+  background-color: #fff;
+  border-radius: 20px;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.08);
+}
+
+
+.result-highlight-box {
+  background-color: #fff3eb;
+  border-radius: 22px;
+  padding: 50px 50px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+  margin-bottom: 40px;
+  min-height: 200px;
+
+  /* 👇 Enhance separation from background */
+  border: 1px solid #e8d6cc;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);  
+
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Hover effect for 3D pop */
+.result-highlight-box:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.12);
+}
+
+.result-text {
+  flex: 1 1 60%;
+}
+
+.result-title {
+  font-size: 3.8em;
+  font-weight: 790;
+  color: #1d1d1f;
+  margin-bottom: 12px;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.result-type {
+  font-size: 2.8em;
+  font-weight: 700;
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.result-image {
+  flex: 1 1 60%;
+  display: flex;
+  justify-content: flex-end;
+  align-items: stretch;
+  height: 100%;
+  overflow: hidden;
+  border-radius: 30px;
+}
+
+.result-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;   /* ⬅️ Fill both height and width */
+  border-radius: 28px;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.08);
+}
+
+/* MBTI Type Text Colors */
+.purple { color: #393391 !important; }
+.yellow { color: #f4b860 !important; }
+.green  { color: #658a2f !important; }
+.pink   { color: #7c2f8b !important; }
+
+/* === TRAIT SECTION FIXED STYLING === */ 
+.trait-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* Still 2 columns but wider */
+  gap: 40px;                      /* Slightly more breathing room */
+  max-width: 1150px;             /* Increased width */
+  margin: 0 auto 60px;
+}
+
+.trait-box {
+  background-color: #fff8f1;
+  padding: 28px 32px; /* Wider padding */
+  border-radius: 20px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.06);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.trait-box:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.12);
+}
+
+.trait-box h3 {
+  font-size: 24px;
+  margin-top: 8px;         /* ✅ Added to give gap from top */
+  margin-bottom: 8px;
+  font-weight: 800;
+  color: #2c2c2c;
+}
+
+.trait-desc {
+  font-size: 14.5px;
+  color: #444;
+  margin-bottom: 16px;
+}
+
+.trait-bar-container {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.trait-bar {
+  width: 100%;
+  height: 18px;
+  background-color: #eaeaea;
+  border-radius: 10px;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+}
+
+.trait-fill {
+  height: 100%;
+  width: 0%;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  font-size: 12px;
+  font-weight: 700;
+  color: white;
+  border-radius: 10px;
+  padding: 0 10px;
+  white-space: nowrap;
+  transition: width 0.4s ease, background-color 0.3s ease;
+}
+
+/* Bar colors */
+.trait-fill.purple { background-color: #6b5b95; }
+.trait-fill.yellow { background-color: #f4b860; }
+.trait-fill.green  { background-color: #88b04b; }
+.trait-fill.pink   { background-color: #cd7e7d; }
+
+.trait-side-labels {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  font-weight: 600;
+  color: #444;
+  margin-top: 4px;
+}
+
+/* ========== REMOVE BACKGROUND FROM MBTI TYPE ========== */
+.result-type {
+  font-size: 2.8em;
+  font-weight: 700;
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: none !important;
+  padding: 0 !important;
+}
+
+/* === ABOUT SECTION + CHARACTERISTICS SECTION === */
+#aboutSection {
+  background-color: #fffdf7;
+  padding: 32px 40px;
+  border-radius: 20px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+  margin: 40px auto;
+  max-width: 1100px;
+}
+
+#aboutHeading {
+  font-size: 28px;
+  font-weight: 800;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+#aboutText {
+  font-size: 16px;
+  color: #444;
+  line-height: 1.6;
+  margin-bottom: 24px;
+}
+
+.characteristics-list {
+  list-style-type: disc;
+  padding-left: 24px;
+  font-size: 15.5px;
+  color: #555;
+  margin-top: 10px;
+}
+
+.characteristics-list li {
+  margin-bottom: 10px;
+  line-height: 1.4;
+}
+/* ================== TIPS & BUTTON SECTION ================== */
+
+#tipsSection {
+  text-align: center;
+  margin: 50px auto 30px;
+}
+
+#showTipsBtn,
+#knowMoreBtn {
+  display: inline-block;
+  background-color: #6b5b95;
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  padding: 14px 28px;
+  margin: 10px;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.1);
+}
+
+#showTipsBtn:hover,
+#knowMoreBtn:hover {
+  background-color: #574b83;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+#tipsList {
+  background-color: #fff8f2;
+  border: 1px solid #f2dfd0;
+  border-radius: 16px;
+  margin: 20px auto 0;
+  padding: 24px 32px;
+  max-width: 850px;
+  text-align: left;
+  list-style-type: disc;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+  transition: all 0.3s ease-in-out;
+  font-size: 15.5px;
+  color: #444;
+}
+
+/* Hidden class */
+.hidden {
+  display: none;
+}
+
+#tipsList li {
+  margin-bottom: 14px;
+  padding-left: 8px;
+  line-height: 1.6;
+}
+/* Wrapper for Tips & Know More buttons */
+#tipsSection {
+  text-align: center;
+  margin: 50px auto 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}

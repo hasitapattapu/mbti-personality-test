@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>MBTI Result | MBTI Explorer</title>
+  <link rel="stylesheet" href="../mbti.css" />
+  <link rel="icon" href="../../assets/logo.webp" type="image/webp">
+</head>
+<body class="result-page">
+  <!-- ========== HEADER (Same as mbti.html) ========== -->
+  <header class="site-header">
+    <div class="logo-name">
+      <img src="../../assets/logo.webp" alt="Logo" id="site-logo">
+      <span class="site-title">MBTI Explorer</span>
+    </div>
+    <nav class="nav-bar">
+      <div class="dropdown">
+        <button class="dropbtn">Personality Tests ▼</button>
+        <div class="dropdown-content">
+          <a href="../../enneagram/en.html">Enneagram Personality Test</a>
+          <a href="../../disc/di.html">DISC Personality Test</a>
+          <a href="../../emotional_intelligence/ei.html">Emotional Intelligence</a>
+        </div>
+      </div>
+      <div class="nav-item">
+        <a href="../../personality_traits/personality.html">Personality Traits</a>
+      </div>
+    </nav>
+  </header>
+
+<!-- ========== RESULT CONTAINER ========== -->
+<div class="result-container">
+  <div class="result-highlight-box">
+    <div class="result-text">
+      <h2 id="roleTitle" class="result-title">Your Role Title</h2>
+      <p id="mbtiType" class="result-type">MBTI TYPE</p>
+    </div>
+    <div class="result-image">
+      <img id="mbtiImage" src="" alt="MBTI Type Image">
+    </div>
+  </div>
+</div>
+
+ <!-- ========== TRAIT GRID (2x2) ========== -->
+<div class="trait-grid">
+
+  <!-- MIND -->
+  <div class="trait-box">
+    <h3><b>Mind</b></h3>
+    <p class="trait-desc">This trait determines how we interact with our environment.</p>
+    <div class="trait-bar-container">
+      <div class="trait-bar">
+        <div class="trait-fill purple" id="mindBar">
+          <span class="trait-percent" id="mindPercent"></span>
+        </div>
+      </div>
+      <div class="trait-side-labels">
+        <span>EXTRAVERTED(E)</span>
+        <span>INTROVERTED(I)</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ENERGY -->
+  <div class="trait-box">
+    <h3><b>Energy</b></h3>
+    <p class="trait-desc">This trait shows how we focus energy and process information.</p>
+    <div class="trait-bar-container">
+      <div class="trait-bar">
+        <div class="trait-fill yellow" id="energyBar">
+          <span class="trait-percent" id="energyPercent"></span>
+        </div>
+      </div>
+      <div class="trait-side-labels">
+        <span>SENSING(S)</span>
+        <span>INTUITION(N)</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- NATURE -->
+  <div class="trait-box">
+    <h3><b>Nature</b></h3>
+    <p class="trait-desc">This trait influences how we make decisions and cope with emotions.</p>
+    <div class="trait-bar-container">
+      <div class="trait-bar">
+        <div class="trait-fill green" id="natureBar">
+          <span class="trait-percent" id="naturePercent"></span>
+        </div>
+      </div>
+      <div class="trait-side-labels">
+        <span>THINKING(T)</span>
+        <span>FEELING(F)</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- TACTICS -->
+  <div class="trait-box">
+    <h3><b>Tactics</b></h3>
+    <p class="trait-desc">This trait reflects our approach to work, planning and decision‑making.</p>
+    <div class="trait-bar-container">
+      <div class="trait-bar">
+        <div class="trait-fill pink" id="tacticsBar">
+          <span class="trait-percent" id="tacticsPercent"></span>
+        </div>
+      </div>
+      <div class="trait-side-labels">
+        <span>JUDGING(J)</span>
+        <span>PERCEIVING(P)</span>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+
+    <!-- ========== ABOUT SECTION ========== -->
+    <section id="aboutSection">
+      <h3 id="aboutHeading">About [MBTI]</h3>
+      <p id="aboutText">Your MBTI gist will appear here.</p>
+    </section>
+    <!-- ========== TIPS SECTION ========== -->
+    <section id="tipsSection">
+      <button id="showTipsBtn">Unlock Your Best Self</button>
+      <ul id="tipsList" class="hidden"></ul>
+       <a id="knowMoreBtn" href="#">Know more about your type</a>
+</div>
+    </section>
+
+  <!-- ========== JS ========== -->
+  <script src="../mbti.js"></script>
+</body>
+</html>

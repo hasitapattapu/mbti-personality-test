@@ -1,0 +1,659 @@
+/* ==========================================
+   Enneagram Personality Test Styling
+   (Consistent with MBTI Theme - Blue)
+========================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f4f7fc;
+  color: #333;
+}
+
+/* ---------- HEADER ---------- */
+.site-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #0b1f3a;
+  padding: 20px 40px;
+  border-bottom: 1px solid #ddd;
+  position: sticky;
+  top: 0;
+  z-index: 999;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.logo-name {
+  display: flex;
+  align-items: center;
+}
+
+#site-logo {
+  width: 56px;
+  height: 56px;
+  margin-right: 14px;
+  border-radius: 50%;
+  box-shadow: 0 4px 8px rgba(92, 107, 192, 0.3);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#site-logo:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 12px rgba(92, 107, 192, 0.5);
+}
+
+.site-title {
+  font-size: 28px;
+  font-weight: 700;
+  color: #ffffff;
+  letter-spacing: 0.5px;
+}
+
+.nav-bar {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.dropbtn, .nav-item a {
+  background-color: #ffffff;
+  color: #333;
+  padding: 10px 16px;
+  font-size: 16px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-decoration: none;
+}
+
+.dropbtn:hover, .nav-item a:hover {
+  background-color: #3949AB;
+  color: #fff;
+  border-color: #3949AB;
+  transform: scale(1.05);
+}
+
+.dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #fff;
+  min-width: 220px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  z-index: 1;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.dropdown-content a {
+  color: #333;
+  padding: 12px 18px;
+  text-decoration: none;
+  display: block;
+  transition: background-color 0.2s ease;
+}
+
+.dropdown-content a:hover {
+  background-color: #f2f2f2;
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+/* ---------- MAIN CONTAINER ---------- */
+main {
+  max-width: 950px;
+  margin: 50px auto;
+  background: #fff;
+  border-radius: 12px;
+  padding: 40px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.enneagram-intro h1 {
+  font-size: 30px;
+  text-align: center;
+  color: #2a3684;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.enneagram-intro p {
+  text-align: center;
+  color: #555;
+  font-size: 17px;
+  margin-bottom: 40px;
+}
+
+/* ---------- QUESTIONS ---------- */
+.page {
+  display: none;
+}
+
+.page.active {
+  display: block;
+}
+
+.question-box {
+  padding: 18px 22px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.question-box.white {
+  background-color: #ffffff;
+}
+
+.question-box.grey {
+  background-color: #f3f3f3;
+}
+
+.question-box:hover {
+  transform: scale(1.01);
+  box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+.question-box p {
+  font-weight: 600;
+  font-size: 17px;
+  color: #222;
+  margin-bottom: 12px;
+}
+
+/* ---------- OPTIONS ---------- */
+.options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.options label {
+  font-size: 15px;
+  color: #444;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.options label:hover {
+  color: #3949AB;
+}
+
+.options input[type="radio"] {
+  accent-color: #3949AB;
+  transform: scale(1.5);
+  cursor: pointer;
+}
+
+/* ---------- PAGINATION ---------- */
+#paginationControls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+#paginationControls button {
+  padding: 12px 26px;
+  font-size: 16px;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  background-color: #0b1f3a;
+  color: white;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+#paginationControls button:hover {
+  background-color: #1a2f5a;
+  transform: translateY(-2px);
+}
+
+#prevPageBtn[disabled],
+#prevPageBtn.hidden {
+  display: none !important;
+}
+
+/* ---------- RESPONSIVE ---------- */
+@media (max-width: 768px) {
+  main {
+    padding: 20px;
+  }
+
+  .options {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  #paginationControls {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
+
+
+/*------------description styling------------*/
+
+
+/* ========== ENNEAGRAM HOMEPAGE ========== */
+
+/* What is Enneagram Section */
+.enneagram-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+  padding: 60px 80px;
+  background-color: #fcf8f2;
+  flex-wrap: wrap;
+}
+
+.info-text {
+  flex: 1;
+  min-width: 300px;
+}
+
+.info-text h1 {
+  font-size: 2.4rem;
+  color: #172b4d;
+  margin-bottom: 1rem;
+  font-weight: 700;
+}
+
+.info-text p {
+  font-size: 1rem;
+  line-height: 1.8;
+  color: #444;
+  max-width: 600px;
+}
+
+.info-image {
+  flex: 1;
+  min-width: 300px;
+  text-align: center;
+}
+
+.info-image img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.08);
+}
+
+
+/* Section Title */
+.enneagram-types h2 {
+  font-size: 2rem;
+  text-align: center;
+  color: #333;
+  margin-top: 60px;
+  margin-bottom: 40px;
+  font-weight: bold;
+}
+
+/* Grid Container */
+.type-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  padding: 0 80px 80px;
+  background-color: #fdf7f2;
+}
+
+/* Trait Cards */
+.type-card {
+  background-color: #fff;
+  border-radius: 16px;
+  padding: 2rem 1rem;
+  text-align: center;
+  border: 1px solid #f3cfcf;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.03);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.type-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0,0,0,0.08);
+  background-color: #fefcf9;
+}
+
+.type-card img {
+  width: 96px;
+  height: 96px;
+  object-fit: cover;
+  margin-bottom: 1.2rem;
+  border-radius: 50%;
+  border: 2px solid #ddd;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.08);
+}
+
+/* Type Title */
+.type-card h3 {
+  font-size: 1.5rem;
+  margin: 0.5rem 0;
+  color: #9c1d1d;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Type Gist */
+.type-card p {
+  font-size: 0.95rem;
+  color: #444;
+  line-height: 1.5;
+  margin-top: 0.5rem;
+  padding: 0 0.8rem;
+}
+
+/* Responsive */
+@media (max-width: 1200px) {
+  .type-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .enneagram-info {
+    flex-direction: column;
+    text-align: center;
+    padding: 40px 40px;
+  }
+
+  .info-text, .info-image {
+    flex: unset;
+  }
+
+  .info-text p {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 700px) {
+  .type-grid {
+    grid-template-columns: 1fr;
+    padding: 0 1.5rem 60px;
+  }
+
+  .type-card {
+    padding: 1.5rem;
+  }
+}
+
+/* Enneagram Type Cards Link Styling */
+.type-card a {
+  text-decoration: none;
+  color: #b22727; /* same royal red tone you used */
+  font-weight: 700;
+}
+
+.type-card a h3 {
+  margin: 0.5rem 0;
+  font-size: 1.4rem;
+  transition: color 0.3s ease, transform 0.2s ease;
+}
+
+.type-card a:hover h3 {
+  color: #8c1f1f; /* darker red on hover */
+  transform: scale(1.05);
+  text-decoration: none !important;
+}
+
+.type-card a { 
+    cursor: pointer;
+}
+
+/* ====== ENNEAGRAM TYPE DESCRIPTION PAGE STYLES ====== */
+
+/* ---------- ENNEAGRAM DESCRIPTION TOP SECTION ---------- */
+
+.mbti-top-box {
+  max-width: 1050px;
+  margin: 60px auto 30px;
+  padding: 40px 40px;
+  background-color: #fff3eb;
+  border-radius: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 38px;
+  min-height: 200px;
+  border: 1px solid #e8d6cc;
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.07);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.mbti-top-box:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.1);
+}
+
+/* --- LEFT: Text Title Block --- */
+.mbti-title-box {
+  flex: 1 1 58%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.mbti-title-box h1 {
+  font-family: 'Poppins', sans-serif;
+  font-size: 3.1rem;
+  font-weight: 800;
+  color: #1d1d1f;
+  margin-bottom: 10px;
+  line-height: 1.1;
+}
+
+.title-separator {
+  width: 230px;
+  height: 2px;
+  background-color: #b9855b;
+  border: none;
+  margin: 20px 0 10px 0;
+  margin-left: 0;
+  border-radius: 10px;
+}
+
+.mbti-title-box h2 {
+  font-family: 'Segoe UI', sans-serif;
+  font-size: 2.4rem;
+  font-weight: 700;
+  color: #6c5f92;
+  margin: 0;
+}
+
+/* --- RIGHT: Image Block --- */
+.mbti-type-image {
+  flex: 1 1 42%;
+  display: flex;
+  justify-content: flex-end;
+  align-items: stretch;
+  height: 100%;
+  overflow: hidden;
+  border-radius: 22px;
+}
+
+.mbti-type-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 22px;
+  box-shadow: 0 5px 12px rgba(0, 0, 0, 0.07);
+}
+
+/* --- Responsive Layout for Tablets/Mobiles --- */
+@media (max-width: 900px) {
+  .mbti-top-box {
+    flex-direction: column;
+    text-align: center;
+    padding: 30px 24px;
+    margin-top: 40px;
+  }
+
+  .mbti-title-box {
+    align-items: center;
+  }
+
+  .mbti-type-image {
+    justify-content: center;
+    width: 100%;
+    height: auto;
+  }
+
+  .mbti-type-image img {
+    max-width: 90%;
+    border-radius: 18px;
+  }
+}
+
+/* ===== PAGE LAYOUT (SIDEBAR + CONTENT) ===== */
+
+.mbti-page-layout {
+  display: flex;
+  gap: 24px;
+  max-width: 1250px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+/* Sidebar Table of Contents */
+.toc {
+  width: 230px;
+  max-height: calc(100vh - 150px);
+  overflow-y: auto;
+  position: sticky;
+  top: 140px;
+  padding: 20px 15px;
+  border-radius: 12px;
+  background-color: #f9f9fb;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+  border: 1px solid #eee;
+}
+
+.toc-list {
+  list-style: none;
+  padding-left: 0;
+}
+
+/* Main TOC links */
+.toc-list > li > a {
+  font-size: 17px;
+  font-weight: 600;
+  color: #333;
+  display: block;
+  text-decoration: none;
+  margin-bottom: 7px;
+}
+.toc-list > li > a:hover {
+  color: #6b5b95;
+}
+
+/* Indented sub items (if used later) */
+.toc-list li ul {
+  padding-left: 15px;
+}
+.toc-list li ul li a {
+  font-size: 14px;
+  color: #555;
+}
+.toc-list li ul li a:hover {
+  color: #6b5b95;
+  text-decoration: underline;
+}
+
+/* ---------- Main Content Box ---------- */
+.mbti-content {
+  flex: 1;
+  padding: 30px;
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+  border: 1px solid #eaeaea;
+}
+
+.mbti-content h2 {
+  font-size: 2.2rem;
+  color: #3b3b3b;
+  border-bottom: 2px solid #ddd;
+  padding-bottom: 10px;
+  margin-top: 50px;
+  font-family: "Poppins", sans-serif;
+}
+
+.mbti-content p,
+.mbti-content li {
+  font-size: 18px;
+  color: #333;
+  line-height: 1.7;
+}
+
+.mbti-content ul {
+  padding-left: 25px;
+  margin-bottom: 20px;
+}
+
+/* Responsive Layout */
+@media (max-width: 900px) {
+  .mbti-page-layout {
+    flex-direction: column;
+    padding: 0 20px;
+  }
+  .toc {
+    width: 100%;
+    position: relative;
+    top: 0;
+    margin-bottom: 30px;
+  }
+}
+
+.toc {
+  flex: 0 0 260px;
+  margin-right: 30px;
+  padding: 20px;
+  background-color: #f9f7f4;
+  border-radius: 15px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.07);
+  border: 1px solid #e0d6cb;
+  position: sticky;
+  top: 20px;
+  height: fit-content;
+}
+
+.toc nav ul.toc-list {
+  list-style: none;
+  padding-left: 0;
+  margin: 0;
+}
+
+.toc-list li {
+  margin: 16px 0;
+  padding: 8px 12px;
+  border-left: 4px solid transparent;
+  border-radius: 8px;
+  font-size: 1.05rem;
+  font-weight: 500;
+  transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+.toc-list li a {
+  color: #333;
+  text-decoration: none;
+  display: block;
+}
+
+.toc-list li:hover {
+  background-color: #eeeaf4;
+  border-left: 4px solid #434cb0; /* Highlight bar */
+}

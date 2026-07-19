@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Your Career Competency Result</title>
+  <link rel="stylesheet" href="career.css">
+  <link rel="icon" href="../assets/logo.webp" type="image/webp">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    .result-wrapper {
+      max-width: 850px;
+      margin: 10px auto;
+      background: #fff;
+      padding: 40px;
+      border-radius: 12px;
+      box-shadow: 0 0 12px rgba(0,0,0,0.08);
+    }
+
+    .result-title {
+      font-size: 28px;
+      text-align: center;
+      font-weight: 700;
+      color: #3c229a;
+      margin-bottom: 12px;
+    }
+
+    .subline {
+      text-align: center;
+      color: #555;
+      font-size: 16px;
+      margin-bottom: 30px;
+    }
+
+    .comp-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .comp-list li {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #f7f7fc;
+      padding: 14px 18px;
+      margin-bottom: 12px;
+      border-radius: 10px;
+      font-size: 16px;
+      font-weight: 500;
+      border: 1px solid #e0dfff;
+      transition: 0.3s;
+    }
+
+    .comp-list li:hover {
+      background: #ece9ff;
+      transform: scale(1.01);
+    }
+
+    .comp-list li:first-child {
+      background: #3c229a;
+      color: #fff;
+      font-weight: 700;
+      border: none;
+      box-shadow: 0 0 10px rgba(60,34,154,0.3);
+    }
+
+    .comp-score {
+      font-weight: 700;
+    }
+
+    #careerKnowMoreBtn {
+      margin-top: 24px;
+      width: 100%;
+      padding: 14px;
+      font-size: 16px;
+      font-weight: 600;
+      background: #3c229a;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    #careerKnowMoreBtn:hover {
+      background: #2a1974;
+      box-shadow: 0 0 12px rgba(60,34,154,0.4);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ✅ HEADER -->
+  <header class="site-header">
+    <div class="logo-name">
+      <img src="../assets/logo.webp" alt="Logo" id="site-logo">
+      <span class="site-title">MBTI Explorer</span>
+    </div>
+    <nav class="nav-bar">
+      <div class="dropdown">
+        <button class="dropbtn">Personality Tests ▼</button>
+        <div class="dropdown-content">
+          <a href="../mbti/mbti.html">MBTI Personality Test</a>
+          <a href="../disc/di.html">DISC Personality Test</a>
+          <a href="../enneagram/en.html">Enneagram Personality Test</a>
+        </div>
+      </div>
+      <div class="nav-item">
+        <a href="../personality_traits/personality.html">Personality Traits</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ✅ MAIN CONTENT -->
+  <main>
+    <div class="result-wrapper">
+      <h2 class="result-title">Your Career Competency Ranking</h2>
+      <p class="subline">From strongest to least dominant skill</p>
+
+      <ul class="comp-list" id="competencyResults"></ul>
+
+      <button id="careerKnowMoreBtn">Know More About Career Competencies →</button>
+    </div>
+  </main>
+<script>
+  const results = JSON.parse(localStorage.getItem("careerResult")) || [];
+  const list = document.getElementById("competencyResults");
+
+  results.forEach((item, index) => {
+    const li = document.createElement("li");
+
+    let medal = "";
+    if (index === 0) medal = "🥇 ";
+    else if (index === 1) medal = "🥈 ";
+    else if (index === 2) medal = "🥉 ";
+
+    li.textContent = `${medal}${index + 1}. ${item.name}`;
+    list.appendChild(li);
+  });
+
+  document.getElementById("careerKnowMoreBtn").onclick = () => {
+    window.location.href = "career_description.html";
+  };
+</script>
+
+
+
+</body>
+</html>
